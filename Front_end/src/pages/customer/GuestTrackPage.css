@@ -1,0 +1,109 @@
+.track-page {
+  min-height: 100vh;
+  background: #f7f9fb;
+  padding: 24px 16px 48px;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+}
+
+.track-inner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.track-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 16px;
+  border: 1px solid #e8edf2;
+}
+
+.track-card h2 {
+  margin: 0 0 14px;
+  font-size: 1.1rem;
+  color: #0a7c6e;
+}
+
+.track-field {
+  margin-bottom: 12px;
+}
+
+.track-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #334155;
+}
+
+.track-field input,
+.track-field select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #d1d9e0;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.track-btn {
+  padding: 11px 20px;
+  border-radius: 50px;
+  border: none;
+  background: #0a7c6e;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-top: 8px;
+}
+
+.track-btn-ghost {
+  background: #fff;
+  border: 1.5px solid #d1d9e0;
+  color: #475569;
+}
+
+.track-order {
+  border: 1px solid #e8edf2;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  background: #fafafa;
+}
+
+.track-order:hover {
+  background: #e6f4f2;
+}
+
+.track-order strong {
+  color: #0f172a;
+}
+
+.track-detail {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #cbd5e1;
+  font-size: 13px;
+}
+
+.track-session {
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.track-error {
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+.track-logout {
+  font-size: 13px;
+  color: #64748b;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+}

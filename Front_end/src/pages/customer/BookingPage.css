@@ -1,0 +1,182 @@
+.booking-page {
+  min-height: 100vh;
+  background: #f7f9fb;
+  padding: 24px 16px 48px;
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+}
+
+.booking-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.booking-page h1 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  color: #1a2332;
+}
+
+.booking-lead {
+  margin: 0 0 24px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.booking-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 18px;
+  border: 1px solid #e8edf2;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+}
+
+.booking-card h2 {
+  margin: 0 0 16px;
+  font-size: 1.05rem;
+  color: #0a7c6e;
+  border-bottom: 2px solid #e6f4f2;
+  padding-bottom: 8px;
+}
+
+.bp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 640px) {
+  .bp-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.bp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bp-field span.label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.bp-field em {
+  color: #c0345a;
+  font-style: normal;
+}
+
+.bp-field input,
+.bp-field select,
+.bp-field textarea {
+  padding: 10px 12px;
+  border: 1.5px solid #d1d9e0;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.bp-field input:focus,
+.bp-field select:focus,
+.bp-field textarea:focus {
+  border-color: #0a7c6e;
+}
+
+.bp-field small.err {
+  color: #b91c1c;
+  font-size: 12px;
+}
+
+.bp-radio-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.bp-radio-row label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.bp-note {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 8px;
+  line-height: 1.45;
+}
+
+.bp-consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 13px;
+  color: #475569;
+}
+
+.bp-consent input {
+  margin-top: 3px;
+}
+
+.bp-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  background: #f8fafc;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 16px;
+}
+
+.bp-summary strong {
+  display: block;
+  color: #0f172a;
+}
+
+.bp-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.bp-btn {
+  padding: 12px 22px;
+  border-radius: 50px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.bp-btn-primary {
+  background: #0a7c6e;
+  color: #fff;
+}
+
+.bp-btn-ghost {
+  background: #fff;
+  border: 1.5px solid #d1d9e0;
+  color: #475569;
+}
+
+.bp-success {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.bp-success h3 {
+  margin: 0 0 10px;
+}
+
+.bp-link {
+  color: #0a7c6e;
+  font-weight: 600;
+}
